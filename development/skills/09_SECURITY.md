@@ -6,7 +6,7 @@
 
 ## Known requirements, not verified controls
 
-`../business-logic-v1.0.md` names Google Sign-In and calls for privacy by design, Data Privacy Act compliance, location protection, retention limits, no per-user trails, aggregation thresholds, and consent for data resale. These are template-level statements; no threat model, consent flow, authentication code, authorization rules, secret handling, data inventory, or debug gate exists. Do not claim compliance or deployed controls.
+`../../analysis/business-logic-v1.0.md` names Google Sign-In and calls for privacy by design, Data Privacy Act compliance, location protection, retention limits, no per-user trails, aggregation thresholds, and consent for data resale. These are template-level statements; no threat model, consent flow, authentication code, authorization rules, secret handling, data inventory, or debug gate exists. Do not claim compliance or deployed controls.
 
 ## Required review when implementation begins
 

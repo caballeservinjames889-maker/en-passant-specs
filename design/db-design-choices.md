@@ -1,6 +1,6 @@
 ﻿# Database design choices: En Passant Atlas MVP
 
-This document records the database choices for the responsive web MVP described in `business-logic-v1.1.md`, implemented on Supabase PostgreSQL with a future-compatible UUID identity model. The MVP is online-first; offline synchronization is not a product requirement, although schema conventions preserve compatibility with local UUID-native stores.
+This document records the database choices for the responsive web MVP described in `../analysis/business-logic-v1.1.md`, implemented on Supabase PostgreSQL with a future-compatible UUID identity model. The MVP is online-first; offline synchronization is not a product requirement, although schema conventions preserve compatibility with local UUID-native stores.
 
 ## Identity and relationships
 

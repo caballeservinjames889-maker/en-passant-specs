@@ -6,7 +6,7 @@
 
 ## Current model
 
-En Passant is a proposed ecosystem with separate repository directories for Android (`en-passant-android`), web (`en-passant-web`), backend API (`en-passant-api`), and specifications (`en-passant-specs`). The product concept, users, requirements, and technology choices are not filled in. No application source, manifests, routes, schema, CI, tests, commits, or release tags exist in the three application repositories. The only product-level document, `business-logic-v1.0.md`, is a template with `<Platform>`, `<Team Name>`, and unfinished requirement placeholders. Therefore no runtime data flow or component ownership beyond repository labels can be verified.
+En Passant is a proposed ecosystem with separate repository directories for Android (`en-passant-android`), web (`en-passant-web`), backend API (`en-passant-api`), and specifications (`en-passant-specs`). The product concept, users, requirements, and technology choices are not filled in. No application source, manifests, routes, schema, CI, tests, commits, or release tags exist in the three application repositories. The only product-level document, `../../analysis/business-logic-v1.0.md`, is a template with `<Platform>`, `<Team Name>`, and unfinished requirement placeholders. Therefore no runtime data flow or component ownership beyond repository labels can be verified.
 
 ## Boundaries and flow
 
@@ -25,7 +25,7 @@ No accepted technical decision records exist. The spec template mentions Google 
 
 ## Ranked debt / blockers
 
-1. **Critical — product definition:** replace placeholders in `../business-logic-v1.0.md`; otherwise implementation cannot be validated against user needs.
+1. **Critical — product definition:** replace placeholders in `../../analysis/business-logic-v1.0.md`; otherwise implementation cannot be validated against user needs.
 2. **Critical — repository baselines:** commit application code and manifests; without them setup, security, testing, deployment, and incident guidance cannot be verified.
 3. **High — shared contracts:** define API, identity, and data contracts before clients drift independently (see 04).
 4. **High — operational ownership:** select hosting, release gates, observability, and incident response before production use.

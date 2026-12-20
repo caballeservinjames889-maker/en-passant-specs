@@ -22,6 +22,6 @@
 
 ## Add a feature (blocked on requirements)
 
-First complete `../business-logic-v1.0.md` with real scope and acceptance criteria. Then define API/data/security contracts before implementing separate clients; inventory coupled changes in 04. This guards against client/server drift (see 04 #1–4).
+First complete `../../analysis/business-logic-v1.0.md` with real scope and acceptance criteria. Then define API/data/security contracts before implementing separate clients; inventory coupled changes in 04. This guards against client/server drift (see 04 #1–4).
 
 add what surprised you to `INBOX.md`

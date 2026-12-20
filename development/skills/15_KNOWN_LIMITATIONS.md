@@ -5,7 +5,7 @@
 **Confidence note:** Verified against workspace and repository metadata on 2026-11-23. The code wins (see 16).
 
 1. **Critical — implementation absent:** Android, web, and API repositories have no tracked files or commits. All runtime architecture and behavior remain unknown.
-2. **Critical — requirements are placeholders:** `../business-logic-v1.0.md` leaves project identity, description, and most requirements as template text. Google Sign-In and privacy statements are not implementation evidence.
+2. **Critical — requirements are placeholders:** `../../analysis/business-logic-v1.0.md` leaves project identity, description, and most requirements as template text. Google Sign-In and privacy statements are not implementation evidence.
 3. **High — Git guide has placeholders:** `../git-guidelines.md` uses `code-name` in scope examples and blank tag tables. Confirm naming and release policy before use.
 4. **High — no test or deploy evidence:** no tests, CI, build manifests, environments, or deployment records exist.
 5. **High — no data/API/security design:** schema, routes, authz, retention mechanics, and threat model are absent.
