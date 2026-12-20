@@ -3,10 +3,12 @@
 ## Design and evidence rules
 
 - **Format:** 16:9 widescreen; concise, large-type slides.
-- **Primary sans-serif:** Aptos Display for headlines.
-- **Secondary font:** Aptos for body copy and labels.
+- **Primary sans-serif:** Aptos Display for titles and headings.
+- **Secondary sans-serif:** Aptos for body copy, labels, and footnotes.
+- **Type scale:** Cover title 36 pt bold; tagline 22 pt; slide headings 29 pt; body 18–24 pt; footnotes and source lines 10–12 pt.
 - **Visual language:** Navy, teal, warm white, and restrained gold; use simple chessboard and journey diagrams. Keep evidence notes legible.
 - **Evidence rule:** All project claims below come from the approved artifacts listed for each slide. The problem statement is the approved product framing, not a measured prevalence estimate. Scenario values are not actual results, approved pricing, or forecasts.
+- **Mockup rule:** No implemented interface or approved screen mockup is present in the project artifacts. Use the editable board and workflow diagrams; do not present a fabricated screen as a real product screenshot.
 
 ## Slide 1 — En Passant Atlas
 
@@ -15,7 +17,7 @@
 **Descriptor:** A web-based visual chess-learning journal for beginner players and school chess clubs.  
 **Team/contact:** Team and operator to be confirmed before launch; no contact details are documented in the approved artifacts.
 
-**Visual:** A simple chessboard motif paired with the three-part tagline. Keep the missing contact explicit rather than using a fabricated address.
+**Visual:** A simple chessboard motif paired with the three-part tagline and the find → practice → journal path. Keep the missing contact explicit rather than using a fabricated address.
 
 **Supporting artifacts:** [Business Logic v1.1](business-logic-v1.1.md) — project title, target audience, value proposition, responsive web direction, and team/operator status.
 
@@ -35,12 +37,12 @@
 
 ## Slide 3 — A four-step MVP loop
 
-1. **Discover:** Browse or search curated published lessons; no account required.
-2. **Practice:** Make and undo moves; reveal the intended solution or line.
-3. **Save:** Sign in with Google; save a lesson with an optional private note.
-4. **Return:** Reopen, edit, or delete the learner’s own journal entries.
+1. **Discover:** Browse or search lessons; no account needed.
+2. **Practice:** Make or undo moves; reveal the intended solution line.
+3. **Save:** Google sign-in; save a lesson with an optional private note.
+4. **Return:** Reopen, edit, or delete the learner’s own entries.
 
-**Supporting MVP controls:** Trusted editors draft and publish lessons; administrators manage editor access and can remove incorrect or harmful content. The responsive experience includes keyboard-accessible navigation, understandable board instructions, clear error states, and board feedback that does not rely on color alone.
+**Supporting MVP controls:** Trusted editors publish lessons; administrators manage editor access and can remove incorrect or harmful content. Requirements include a responsive web experience, the selected Next.js direction, keyboard-accessible navigation, understandable board instructions, clear error states, and board feedback that does not rely on color alone.
 
 **Visual:** Four connected cards with one verb and one short description each. Use a small footer for editor/admin controls and accessibility.
 
@@ -54,7 +56,7 @@
 
 **Evidence gap:** The approved artifacts do not provide a direct market-size estimate, local school/learner counts, validated demand, competitor analysis, or willingness-to-pay research. Do not claim TAM/SAM/SOM or market share.
 
-**Visual:** Two audience tiles lead to a “pilot target” card displaying “5 learners” and “≥4 complete the workflow”; label the figures “target, not result.” Place the missing-market-evidence note in a high-contrast footer panel.
+**Visual:** Two audience tiles lead to a “pilot target” card displaying “5 beginner learners” and “≥4 independently complete find → practice → save → reopen”; label the figures “target, not result.” Place the missing-market-evidence note in a high-contrast footer panel.
 
 **Supporting artifacts:** [Business Logic v1.1](business-logic-v1.1.md) — target audience and pilot success criterion; [Sense Making](../planning/sense-making.md) — broad education-technology context, not a project-specific market study.
 
