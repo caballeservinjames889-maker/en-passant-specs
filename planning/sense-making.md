@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of a Web-based En Passant Atlas: a visual chess-learning journal using Next.js for beginner players and school chess clubs
+TEAM: To confirm before launch
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"A meta-analysis found that chess instruction produces only modest transfer to academic and cognitive skills, with limitations in the underlying evidence.","Sala, G., & Gobet, F. (2016). Do the benefits of chess instruction transfer to academic and cognitive skills? A meta-analysis. Educational Research Review, 18, 46–57. https://doi.org/10.1016/j.edurev.2016.02.002",5,4,3,3
+Social,"A quasi-experimental school study associated extracurricular chess with gains in children's cognitive, coping, problem-solving, and socio-affective measures.","Aciego, R., García, L., & Betancort, M. (2012). The benefits of chess for the intellectual and social-emotional enrichment in schoolchildren. The Spanish Journal of Psychology, 15(2), 551–559. https://doi.org/10.5209/rev_SJOP.2012.v15.n2.38866",5,4,4,3
+Social,"UNESCO's education technology review emphasizes that digital tools should supplement, not replace, teachers and face-to-face interaction.","Global Education Monitoring Report Team. (2023). Global education monitoring report 2023: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org/gem-report/en/technology",4,4,3,3
+Social,"The Convention on the Rights of the Child recognizes children's right to express views on matters affecting them and have those views considered according to age and maturity.","United Nations. (1989). Convention on the Rights of the Child. UNICEF. https://www.unicef.org/child-rights-convention/convention-text",4,4,2,3
+Social,"Children have a right to rest, leisure, play, and age-appropriate recreational and cultural activities.","United Nations. (1989). Convention on the Rights of the Child. UNICEF. https://www.unicef.org/child-rights-convention/convention-text",4,3,2,2
+Technological,"Digital learning can widen access, but gaps in connectivity leave many learners unable to benefit from online education.","Global Education Monitoring Report Team. (2023). Global education monitoring report 2023: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org/gem-report/en/technology",5,5,2,4
+Technological,"UNESCO recommends adopting education technology only when it is appropriate, equitable, evidence-based, and sustainable.","Global Education Monitoring Report Team. (2023). Global education monitoring report 2023: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org/gem-report/en/technology",5,4,2,4
+Technological,"The UN notes that emerging technologies create risks that are not yet fully known and calls for effective human oversight.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",4,4,4,3
+Technological,"ITU reports wide variation in users' digital skill levels across countries, even where internet use is similar.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",5,4,3,3
+Technological,"The UN compact identifies interoperability between digital systems and compatible governance approaches as important development catalysts.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",3,3,3,2
+Economic,"Education technology's short- and long-term costs are often underestimated, challenging assumptions that digital delivery is automatically cheaper.","Global Education Monitoring Report Team. (2023). Global education monitoring report 2023: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org/gem-report/en/technology",4,4,3,3
+Economic,"Affordable connectivity remains a policy priority, and access costs can constrain the audience for a browser-based learning service.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",5,4,3,4
+Economic,"In low-income countries, fixed broadband can cost nearly one-third of average income, while mobile data also takes a larger income share than in high-income economies.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",5,5,3,4
+Economic,"The UN compact identifies concentrated technological capacity and market power as barriers to equitable participation in the digital economy.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",3,4,3,3
+Economic,"The 2022 global e-waste stream contained an estimated US$62 billion in recoverable resources that were not accounted for through documented recycling.","International Telecommunication Union, & United Nations Institute for Training and Research. (2024). The global e-waste monitor 2024. https://ewastemonitor.info/the-global-e-waste-monitor-2024/",2,3,3,2
+Environmental,"Data centres used about 415 TWh of electricity in 2024, roughly 1.5% of global electricity consumption.","International Energy Agency. (2025). Energy and AI. https://www.iea.org/reports/energy-and-ai",3,3,3,2
+Environmental,"The UN compact calls for sustainability across the life cycle of digital technologies and equipment, including resource efficiency.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",3,3,2,2
+Environmental,"The world generated 62 million tonnes of e-waste in 2022, and only 22.3% was documented as properly collected and recycled.","International Telecommunication Union, & United Nations Institute for Training and Research. (2024). The global e-waste monitor 2024. https://ewastemonitor.info/the-global-e-waste-monitor-2024/",2,3,2,2
+Environmental,"Global e-waste is projected to reach 82 million tonnes by 2030, while documented recycling is growing much more slowly.","International Telecommunication Union, & United Nations Institute for Training and Research. (2024). The global e-waste monitor 2024. https://ewastemonitor.info/the-global-e-waste-monitor-2024/",2,3,3,2
+Environmental,"Discarded electronic products can contain toxic substances such as mercury that pose environmental and human-health hazards.","International Telecommunication Union, & United Nations Institute for Training and Research. (2024). The global e-waste monitor 2024. https://ewastemonitor.info/the-global-e-waste-monitor-2024/",2,3,2,2
+Political,"The Global Digital Compact commits governments to closing digital divides within and between countries.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",4,4,2,3
+Political,"The compact calls for stronger frameworks to protect children online, making child-focused digital learning a policy concern as well as a design issue.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",4,4,3,3
+Political,"The compact commits to international governance of artificial intelligence and responsible, equitable data governance.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",3,3,3,3
+Political,"The UN calls for governments, businesses, civil society, technical communities, and academia to work together on digital policy.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",3,3,2,3
+Political,"The compact calls for forward-looking monitoring of emerging technologies so institutions can anticipate and respond to new risks.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",3,3,3,3
+Legal,"Where consent is the legal basis, GDPR Article 8 requires parental authorization below the applicable national age threshold, which may be 13–16.","European Parliament and Council of the European Union. (2016). Regulation (EU) 2016/679 (General Data Protection Regulation). Official Journal of the European Union, L 119, 1–88. https://eur-lex.europa.eu/eli/reg/2016/679/oj",5,4,3,4
+Legal,"The Convention on the Rights of the Child protects children from unlawful privacy interference and recognizes their right to education.","United Nations. (1989). Convention on the Rights of the Child. UNICEF. https://www.unicef.org/child-rights-convention/convention-text",5,4,2,4
+Legal,"The Philippine Data Privacy Act requires personal information to be processed for specified, legitimate purposes, kept proportionate, and retained only as long as necessary.","Republic of the Philippines. (2012). Republic Act No. 10173: Data Privacy Act of 2012. National Privacy Commission. https://privacy.gov.ph/data-privacy-act/",5,5,2,4
+Legal,"The Philippine Data Privacy Act gives data subjects rights to be informed, access their information, correct errors, and seek blocking or destruction in specified cases.","Republic of the Philippines. (2012). Republic Act No. 10173: Data Privacy Act of 2012. National Privacy Commission. https://privacy.gov.ph/data-privacy-act/",5,4,2,3
+Legal,"The Philippine Data Privacy Act requires controllers to use reasonable organizational, physical, and technical safeguards against unlawful disclosure and processing.","Republic of the Philippines. (2012). Republic Act No. 10173: Data Privacy Act of 2012. National Privacy Commission. https://privacy.gov.ph/data-privacy-act/",5,5,2,4
+Ethical,"UNESCO's AI ethics recommendation calls for privacy protections and safeguards against exploiting learner interaction data commercially.","UNESCO. (2021). Recommendation on the ethics of artificial intelligence. https://unesdoc.unesco.org/ark:/48223/pf0000381137",4,4,3,3
+Ethical,"Education technology can deepen existing inequalities when its use excludes learners who lack access or support.","Global Education Monitoring Report Team. (2023). Global education monitoring report 2023: Technology in education: A tool on whose terms? UNESCO. https://www.unesco.org/gem-report/en/technology",5,5,3,4
+Ethical,"The UN compact says digital services should be accessible and affordable and should support linguistic and cultural diversity.","United Nations. (2024). Global Digital Compact. https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",4,4,3,3
+Ethical,"In 2024, 70% of men and 65% of women used the internet globally, showing a continuing gender gap in digital participation.","International Telecommunication Union. (2024). Measuring digital development: Facts and figures 2024. https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/",4,4,3,3
+Ethical,"The Convention on the Rights of the Child requires the child's best interests to be a primary consideration in actions concerning children.","United Nations. (1989). Convention on the Rights of the Child. UNICEF. https://www.unicef.org/child-rights-convention/convention-text",5,5,2,4
+```
